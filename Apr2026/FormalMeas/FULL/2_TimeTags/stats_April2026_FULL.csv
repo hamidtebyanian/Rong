@@ -1,0 +1,25 @@
+# SDI-QRNG statistics — send to Hamid for SDP
+name,April2026_FULL
+protocol,1
+awg_word,1001101001
+p0,0.5000
+p1,0.5000
+d7,2868
+d3,4268
+total_rounds,5999994000
+duration_s,59.999999
+rate_signal_Hz,937391.91
+rate_idler_Hz,1287414.01
+gate_width_ps,300
+gated_signal,48277564
+gated_idler,65587546
+n_x_0,2999997000
+n_x_1,2999997000
+N_00_x0,2999984000
+N_10_x0,5175
+N_01_x0,7594
+N_11_x0,231
+N_00_x1,2892555262
+N_10_x1,41862017
+N_01_x1,59169580
+N_11_x1,6410141
